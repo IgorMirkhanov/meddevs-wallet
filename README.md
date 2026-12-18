@@ -87,3 +87,10 @@ stripe listen --forward-to localhost:3000/api/webhooks/stripe
 4. Для пополнения смотреть `topups.status` и таблицу `webhook_events`: повтор вебхука не должен добавлять вторую строку `ledger` с `type=topup`.
 
 Подробности решений — в [DECISIONS.md](./DECISIONS.md). История агента — в [docs/ai-history/README.md](./docs/ai-history/README.md).
+
+## Материалы для сдачи
+
+- Репозиторий: https://github.com/IgorMirkhanov/meddevs-wallet
+- Запуск на тестовых данных: этот README, без ключей поднимается mock
+- Решения, проверки и ограничения: [DECISIONS.md](./DECISIONS.md)
+- Полная история работы с агентом: [docs/ai-history/](./docs/ai-history/)
