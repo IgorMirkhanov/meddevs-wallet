@@ -8,7 +8,7 @@
 
 Других агентов и отдельных неудачных сессий не было: смена подхода видна внутри этого же файла.
 
-Тестовые ключи Stripe в экспорте замаскированы. Скрипт `scripts/export-ai-history.mjs` заменяет шаблоны `sk_test_`, `sk_live_`, `pk_test_`, `pk_live_`, `whsec_` и идентификатор аккаунта Stripe на `[REDACTED]`. Повторный экспорт:
+Тестовые ключи Stripe в экспорте замаскированы. Скрипт `scripts/export-ai-history.mjs` заменяет ключи Stripe и идентификаторы аккаунта на `[REDACTED]`. Повторный экспорт:
 
 ```bash
 node scripts/export-ai-history.mjs

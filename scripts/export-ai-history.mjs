@@ -17,7 +17,7 @@ text = text
   .replace(/whsec_[A-Za-z0-9]+/g, "whsec_[REDACTED]")
   .replace(/rk_live_[A-Za-z0-9]+/g, "rk_live_[REDACTED]")
   .replace(/rk_test_[A-Za-z0-9]+/g, "rk_test_[REDACTED]")
-  .replace(/51UnyAnEafxMTbmPc[A-Za-z0-9]*/g, "[STRIPE_ACCOUNT_REDACTED]");
+  .replace(/\b51[A-Za-z0-9]{14,}\b/g, "[STRIPE_ACCOUNT_REDACTED]");
 fs.writeFileSync(dst, text);
 const lines = text.trim() ? text.trim().split(/\n/).length : 0;
 console.log(JSON.stringify({ dst, lines, bytes: Buffer.byteLength(text), redacted: before !== text }));
